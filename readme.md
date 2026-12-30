@@ -2,9 +2,9 @@
 <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=oiiii+👋🤓;+me+chamo+Wesley!;" />
 </h1
 <div  align="center" >
-  - 🔭 Atualmente trabalhando na empresa CEPEL como Suporte Técnico💻
+  - 🔭 Atualmente trabalhando na empresa CEPEL como Suporte Técnico SAGE💻
 <br>
-- 📚 Estudando React e Python 📚
+- 📚 Estudando React, C, Java e Python 📚
 </div>
 <h2 align="center" >⚒️ Linguagens-Frameworks-Ferramentas ⚒️</h2>
 <br>
@@ -20,7 +20,7 @@
 <br>  
 <br> 
 <h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=obrigado+pela+atenção!👋🤓;" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=obrigado+pela+atenção!👋;" />
 </h1>
 
 ![Snake gif](https://github.com/wxsleyb/wxsleyb/blob/output/github-contribution-grid-snake.svg)
